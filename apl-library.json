@@ -1,0 +1,20 @@
+{
+  "name": "caio",
+  "package": "caio",
+  "version": "1.0.0",
+  "title": "مكتبة caio للغة APL",
+  "description": "مكتبة caio للغة APL. كلمات عربية للغة APL تلف حزمة caio.",
+  "entry": "caio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "caio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "caio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-caio"
+}
